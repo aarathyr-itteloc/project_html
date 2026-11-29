@@ -1,7 +1,7 @@
 from enum import Enum
 
+from htmlnode import HTMLNode, ParentNode
 from inline_markdown import text_to_textnodes
-from src.htmlnode import HTMLNode, ParentNode
 from textnode import TextNode, TextType, text_node_to_html_node
 
 
